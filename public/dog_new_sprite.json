@@ -1,0 +1,25 @@
+{
+    "textures": [
+        {
+            "image": "dog_new_sprite.png",
+            "format": "RGBA8888",
+            "size": {
+                "w": 1024,
+                "h": 1024
+            },
+            "scale": 1,
+            "frames": []
+        }
+    ],
+    "meta": {
+        "app": "Generative Sprite Indexer",
+        "version": "1.0",
+        "collision": {
+            "width": 64,
+            "height": 32,
+            "offsetX": 96,
+            "offsetY": 180
+        },
+        "scale": 1
+    }
+}

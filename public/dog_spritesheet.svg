@@ -1,0 +1,130 @@
+<svg width="96" height="128" viewBox="0 0 96 128" xmlns="http://www.w3.org/2000/svg">
+<style>
+  .body { fill: #c89650; }
+  .ear { fill: #825028; }
+  .leg { fill: #966432; }
+  .eye { fill: #000; }
+</style>
+
+<!-- Row 0: Down -->
+<!-- Frame 0: left leg front -->
+<g transform="translate(0, 0)">
+  <rect x="10" y="24" width="4" height="6" class="leg"/>
+  <rect x="18" y="22" width="4" height="6" class="leg"/>
+  <rect x="8" y="10" width="16" height="14" rx="3" class="body"/>
+  <rect x="10" y="4" width="12" height="10" rx="3" class="body"/>
+  <rect x="8" y="4" width="4" height="6" class="ear"/>
+  <rect x="20" y="4" width="4" height="6" class="ear"/>
+  <rect x="13" y="10" width="2" height="2" class="eye"/>
+  <rect x="17" y="10" width="2" height="2" class="eye"/>
+</g>
+<!-- Frame 1: idle -->
+<g transform="translate(32, 0)">
+  <rect x="10" y="22" width="4" height="6" class="leg"/>
+  <rect x="18" y="22" width="4" height="6" class="leg"/>
+  <rect x="8" y="10" width="16" height="14" rx="3" class="body"/>
+  <rect x="10" y="4" width="12" height="10" rx="3" class="body"/>
+  <rect x="8" y="4" width="4" height="6" class="ear"/>
+  <rect x="20" y="4" width="4" height="6" class="ear"/>
+  <rect x="13" y="10" width="2" height="2" class="eye"/>
+  <rect x="17" y="10" width="2" height="2" class="eye"/>
+</g>
+<!-- Frame 2: right leg front -->
+<g transform="translate(64, 0)">
+  <rect x="10" y="22" width="4" height="6" class="leg"/>
+  <rect x="18" y="24" width="4" height="6" class="leg"/>
+  <rect x="8" y="10" width="16" height="14" rx="3" class="body"/>
+  <rect x="10" y="4" width="12" height="10" rx="3" class="body"/>
+  <rect x="8" y="4" width="4" height="6" class="ear"/>
+  <rect x="20" y="4" width="4" height="6" class="ear"/>
+  <rect x="13" y="10" width="2" height="2" class="eye"/>
+  <rect x="17" y="10" width="2" height="2" class="eye"/>
+</g>
+
+<!-- Row 1: Left -->
+<!-- Frame 0: left leg front -->
+<g transform="translate(0, 32)">
+  <rect x="10" y="24" width="4" height="6" class="leg"/>
+  <rect x="18" y="20" width="4" height="6" class="leg"/>
+  <rect x="6" y="12" width="20" height="10" rx="3" class="body"/>
+  <rect x="6" y="4" width="10" height="10" rx="2" class="body"/>
+  <rect x="12" y="4" width="4" height="6" class="ear"/>
+  <rect x="9" y="10" width="2" height="2" class="eye"/>
+</g>
+<!-- Frame 1: idle -->
+<g transform="translate(32, 32)">
+  <rect x="10" y="22" width="4" height="6" class="leg"/>
+  <rect x="18" y="22" width="4" height="6" class="leg"/>
+  <rect x="6" y="12" width="20" height="10" rx="3" class="body"/>
+  <rect x="6" y="4" width="10" height="10" rx="2" class="body"/>
+  <rect x="12" y="4" width="4" height="6" class="ear"/>
+  <rect x="9" y="10" width="2" height="2" class="eye"/>
+</g>
+<!-- Frame 2: right leg front -->
+<g transform="translate(64, 32)">
+  <rect x="10" y="20" width="4" height="6" class="leg"/>
+  <rect x="18" y="24" width="4" height="6" class="leg"/>
+  <rect x="6" y="12" width="20" height="10" rx="3" class="body"/>
+  <rect x="6" y="4" width="10" height="10" rx="2" class="body"/>
+  <rect x="12" y="4" width="4" height="6" class="ear"/>
+  <rect x="9" y="10" width="2" height="2" class="eye"/>
+</g>
+
+<!-- Row 2: Right -->
+<!-- Frame 0: left leg front -->
+<g transform="translate(0, 64)">
+  <rect x="10" y="24" width="4" height="6" class="leg"/>
+  <rect x="18" y="20" width="4" height="6" class="leg"/>
+  <rect x="6" y="12" width="20" height="10" rx="3" class="body"/>
+  <rect x="16" y="4" width="10" height="10" rx="2" class="body"/>
+  <rect x="16" y="4" width="4" height="6" class="ear"/>
+  <rect x="21" y="10" width="2" height="2" class="eye"/>
+</g>
+<!-- Frame 1: idle -->
+<g transform="translate(32, 64)">
+  <rect x="10" y="22" width="4" height="6" class="leg"/>
+  <rect x="18" y="22" width="4" height="6" class="leg"/>
+  <rect x="6" y="12" width="20" height="10" rx="3" class="body"/>
+  <rect x="16" y="4" width="10" height="10" rx="2" class="body"/>
+  <rect x="16" y="4" width="4" height="6" class="ear"/>
+  <rect x="21" y="10" width="2" height="2" class="eye"/>
+</g>
+<!-- Frame 2: right leg front -->
+<g transform="translate(64, 64)">
+  <rect x="10" y="20" width="4" height="6" class="leg"/>
+  <rect x="18" y="24" width="4" height="6" class="leg"/>
+  <rect x="6" y="12" width="20" height="10" rx="3" class="body"/>
+  <rect x="16" y="4" width="10" height="10" rx="2" class="body"/>
+  <rect x="16" y="4" width="4" height="6" class="ear"/>
+  <rect x="21" y="10" width="2" height="2" class="eye"/>
+</g>
+
+<!-- Row 3: Up -->
+<!-- Frame 0: left leg front -->
+<g transform="translate(0, 96)">
+  <rect x="10" y="24" width="4" height="6" class="leg"/>
+  <rect x="18" y="22" width="4" height="6" class="leg"/>
+  <rect x="8" y="10" width="16" height="14" rx="3" class="body"/>
+  <rect x="10" y="4" width="12" height="10" rx="3" class="body"/>
+  <rect x="8" y="4" width="4" height="6" class="ear"/>
+  <rect x="20" y="4" width="4" height="6" class="ear"/>
+</g>
+<!-- Frame 1: idle -->
+<g transform="translate(32, 96)">
+  <rect x="10" y="22" width="4" height="6" class="leg"/>
+  <rect x="18" y="22" width="4" height="6" class="leg"/>
+  <rect x="8" y="10" width="16" height="14" rx="3" class="body"/>
+  <rect x="10" y="4" width="12" height="10" rx="3" class="body"/>
+  <rect x="8" y="4" width="4" height="6" class="ear"/>
+  <rect x="20" y="4" width="4" height="6" class="ear"/>
+</g>
+<!-- Frame 2: right leg front -->
+<g transform="translate(64, 96)">
+  <rect x="10" y="22" width="4" height="6" class="leg"/>
+  <rect x="18" y="24" width="4" height="6" class="leg"/>
+  <rect x="8" y="10" width="16" height="14" rx="3" class="body"/>
+  <rect x="10" y="4" width="12" height="10" rx="3" class="body"/>
+  <rect x="8" y="4" width="4" height="6" class="ear"/>
+  <rect x="20" y="4" width="4" height="6" class="ear"/>
+</g>
+</svg>

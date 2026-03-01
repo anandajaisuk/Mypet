@@ -1,0 +1,27 @@
+{
+  "textures": [
+    {
+      "image": "dog_spritesheet.svg",
+      "format": "RGBA8888",
+      "size": {
+        "w": 96,
+        "h": 128
+      },
+      "scale": 1,
+      "frames": [
+        { "filename": "dog_down_1", "frame": { "x": 0, "y": 0, "w": 32, "h": 32 } },
+        { "filename": "dog_down_2", "frame": { "x": 32, "y": 0, "w": 32, "h": 32 } },
+        { "filename": "dog_down_3", "frame": { "x": 64, "y": 0, "w": 32, "h": 32 } },
+        { "filename": "dog_left_1", "frame": { "x": 0, "y": 32, "w": 32, "h": 32 } },
+        { "filename": "dog_left_2", "frame": { "x": 32, "y": 32, "w": 32, "h": 32 } },
+        { "filename": "dog_left_3", "frame": { "x": 64, "y": 32, "w": 32, "h": 32 } },
+        { "filename": "dog_right_1", "frame": { "x": 0, "y": 64, "w": 32, "h": 32 } },
+        { "filename": "dog_right_2", "frame": { "x": 32, "y": 64, "w": 32, "h": 32 } },
+        { "filename": "dog_right_3", "frame": { "x": 64, "y": 64, "w": 32, "h": 32 } },
+        { "filename": "dog_up_1", "frame": { "x": 0, "y": 96, "w": 32, "h": 32 } },
+        { "filename": "dog_up_2", "frame": { "x": 32, "y": 96, "w": 32, "h": 32 } },
+        { "filename": "dog_up_3", "frame": { "x": 64, "y": 96, "w": 32, "h": 32 } }
+      ]
+    }
+  ]
+}

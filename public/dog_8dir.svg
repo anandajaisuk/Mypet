@@ -1,0 +1,225 @@
+<svg width="192" height="512" viewBox="0 0 192 512" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    .body { fill: #cd9a5b; }
+    .ear { fill: #8a5a2e; }
+    .leg { fill: #b07f43; }
+    .eye { fill: #000000; }
+    .shadow { fill: rgba(0,0,0,0.3); }
+  </style>
+  <g transform="translate(0, 0)">
+    <ellipse cx="32" cy="56" rx="16" ry="6" class="shadow"/>
+    <rect x="22" y="40" width="6" height="10" rx="2" class="leg"/>
+    <rect x="36" y="46" width="6" height="10" rx="2" class="leg"/>
+    <rect x="18" y="28" width="28" height="20" rx="6" class="body"/>
+    <rect x="20" y="12" width="24" height="20" rx="6" class="body"/>
+    <rect x="16" y="14" width="8" height="12" rx="3" class="ear"/>
+    <rect x="40" y="14" width="8" height="12" rx="3" class="ear"/>
+    <circle cx="26" cy="22" r="2" class="eye"/>
+    <circle cx="38" cy="22" r="2" class="eye"/>
+  </g>
+  <g transform="translate(64, 0)">
+    <ellipse cx="32" cy="56" rx="16" ry="6" class="shadow"/>
+    <rect x="22" y="44" width="6" height="10" rx="2" class="leg"/>
+    <rect x="36" y="44" width="6" height="10" rx="2" class="leg"/>
+    <rect x="18" y="28" width="28" height="20" rx="6" class="body"/>
+    <rect x="20" y="12" width="24" height="20" rx="6" class="body"/>
+    <rect x="16" y="14" width="8" height="12" rx="3" class="ear"/>
+    <rect x="40" y="14" width="8" height="12" rx="3" class="ear"/>
+    <circle cx="26" cy="22" r="2" class="eye"/>
+    <circle cx="38" cy="22" r="2" class="eye"/>
+  </g>
+  <g transform="translate(128, 0)">
+    <ellipse cx="32" cy="56" rx="16" ry="6" class="shadow"/>
+    <rect x="22" y="46" width="6" height="10" rx="2" class="leg"/>
+    <rect x="36" y="40" width="6" height="10" rx="2" class="leg"/>
+    <rect x="18" y="28" width="28" height="20" rx="6" class="body"/>
+    <rect x="20" y="12" width="24" height="20" rx="6" class="body"/>
+    <rect x="16" y="14" width="8" height="12" rx="3" class="ear"/>
+    <rect x="40" y="14" width="8" height="12" rx="3" class="ear"/>
+    <circle cx="26" cy="22" r="2" class="eye"/>
+    <circle cx="38" cy="22" r="2" class="eye"/>
+  </g>
+  <g transform="translate(0, 64)">
+    <ellipse cx="32" cy="56" rx="16" ry="6" class="shadow"/>
+    <rect x="24" y="40" width="6" height="10" rx="2" class="leg"/>
+    <rect x="34" y="46" width="6" height="10" rx="2" class="leg"/>
+    <rect x="16" y="28" width="28" height="18" rx="6" class="body"/>
+    <rect x="12" y="16" width="16" height="16" rx="4" class="body"/>
+    <rect x="22" y="14" width="6" height="14" rx="2" class="ear"/>
+    <circle cx="18" cy="22" r="2" class="eye"/>
+  </g>
+  <g transform="translate(64, 64)">
+    <ellipse cx="32" cy="56" rx="16" ry="6" class="shadow"/>
+    <rect x="24" y="44" width="6" height="10" rx="2" class="leg"/>
+    <rect x="34" y="44" width="6" height="10" rx="2" class="leg"/>
+    <rect x="16" y="28" width="28" height="18" rx="6" class="body"/>
+    <rect x="12" y="16" width="16" height="16" rx="4" class="body"/>
+    <rect x="22" y="14" width="6" height="14" rx="2" class="ear"/>
+    <circle cx="18" cy="22" r="2" class="eye"/>
+  </g>
+  <g transform="translate(128, 64)">
+    <ellipse cx="32" cy="56" rx="16" ry="6" class="shadow"/>
+    <rect x="24" y="46" width="6" height="10" rx="2" class="leg"/>
+    <rect x="34" y="40" width="6" height="10" rx="2" class="leg"/>
+    <rect x="16" y="28" width="28" height="18" rx="6" class="body"/>
+    <rect x="12" y="16" width="16" height="16" rx="4" class="body"/>
+    <rect x="22" y="14" width="6" height="14" rx="2" class="ear"/>
+    <circle cx="18" cy="22" r="2" class="eye"/>
+  </g>
+  <g transform="translate(0, 128)">
+    <ellipse cx="32" cy="56" rx="16" ry="6" class="shadow"/>
+    <rect x="24" y="40" width="6" height="10" rx="2" class="leg"/>
+    <rect x="34" y="46" width="6" height="10" rx="2" class="leg"/>
+    <rect x="16" y="28" width="28" height="18" rx="6" class="body"/>
+    <rect x="12" y="16" width="16" height="16" rx="4" class="body"/>
+    <rect x="22" y="14" width="6" height="14" rx="2" class="ear"/>
+    <circle cx="18" cy="22" r="2" class="eye"/>
+  </g>
+  <g transform="translate(64, 128)">
+    <ellipse cx="32" cy="56" rx="16" ry="6" class="shadow"/>
+    <rect x="24" y="44" width="6" height="10" rx="2" class="leg"/>
+    <rect x="34" y="44" width="6" height="10" rx="2" class="leg"/>
+    <rect x="16" y="28" width="28" height="18" rx="6" class="body"/>
+    <rect x="12" y="16" width="16" height="16" rx="4" class="body"/>
+    <rect x="22" y="14" width="6" height="14" rx="2" class="ear"/>
+    <circle cx="18" cy="22" r="2" class="eye"/>
+  </g>
+  <g transform="translate(128, 128)">
+    <ellipse cx="32" cy="56" rx="16" ry="6" class="shadow"/>
+    <rect x="24" y="46" width="6" height="10" rx="2" class="leg"/>
+    <rect x="34" y="40" width="6" height="10" rx="2" class="leg"/>
+    <rect x="16" y="28" width="28" height="18" rx="6" class="body"/>
+    <rect x="12" y="16" width="16" height="16" rx="4" class="body"/>
+    <rect x="22" y="14" width="6" height="14" rx="2" class="ear"/>
+    <circle cx="18" cy="22" r="2" class="eye"/>
+  </g>
+  <g transform="translate(0, 192)">
+    <ellipse cx="32" cy="56" rx="16" ry="6" class="shadow"/>
+    <rect x="24" y="40" width="6" height="10" rx="2" class="leg"/>
+    <rect x="34" y="46" width="6" height="10" rx="2" class="leg"/>
+    <rect x="16" y="28" width="28" height="18" rx="6" class="body"/>
+    <rect x="12" y="16" width="16" height="16" rx="4" class="body"/>
+    <rect x="22" y="14" width="6" height="14" rx="2" class="ear"/>
+  </g>
+  <g transform="translate(64, 192)">
+    <ellipse cx="32" cy="56" rx="16" ry="6" class="shadow"/>
+    <rect x="24" y="44" width="6" height="10" rx="2" class="leg"/>
+    <rect x="34" y="44" width="6" height="10" rx="2" class="leg"/>
+    <rect x="16" y="28" width="28" height="18" rx="6" class="body"/>
+    <rect x="12" y="16" width="16" height="16" rx="4" class="body"/>
+    <rect x="22" y="14" width="6" height="14" rx="2" class="ear"/>
+  </g>
+  <g transform="translate(128, 192)">
+    <ellipse cx="32" cy="56" rx="16" ry="6" class="shadow"/>
+    <rect x="24" y="46" width="6" height="10" rx="2" class="leg"/>
+    <rect x="34" y="40" width="6" height="10" rx="2" class="leg"/>
+    <rect x="16" y="28" width="28" height="18" rx="6" class="body"/>
+    <rect x="12" y="16" width="16" height="16" rx="4" class="body"/>
+    <rect x="22" y="14" width="6" height="14" rx="2" class="ear"/>
+  </g>
+  <g transform="translate(0, 256)">
+    <ellipse cx="32" cy="56" rx="16" ry="6" class="shadow"/>
+    <rect x="22" y="40" width="6" height="10" rx="2" class="leg"/>
+    <rect x="36" y="46" width="6" height="10" rx="2" class="leg"/>
+    <rect x="18" y="28" width="28" height="20" rx="6" class="body"/>
+    <rect x="20" y="12" width="24" height="20" rx="6" class="body"/>
+    <rect x="16" y="14" width="8" height="12" rx="3" class="ear"/>
+    <rect x="40" y="14" width="8" height="12" rx="3" class="ear"/>
+  </g>
+  <g transform="translate(64, 256)">
+    <ellipse cx="32" cy="56" rx="16" ry="6" class="shadow"/>
+    <rect x="22" y="44" width="6" height="10" rx="2" class="leg"/>
+    <rect x="36" y="44" width="6" height="10" rx="2" class="leg"/>
+    <rect x="18" y="28" width="28" height="20" rx="6" class="body"/>
+    <rect x="20" y="12" width="24" height="20" rx="6" class="body"/>
+    <rect x="16" y="14" width="8" height="12" rx="3" class="ear"/>
+    <rect x="40" y="14" width="8" height="12" rx="3" class="ear"/>
+  </g>
+  <g transform="translate(128, 256)">
+    <ellipse cx="32" cy="56" rx="16" ry="6" class="shadow"/>
+    <rect x="22" y="46" width="6" height="10" rx="2" class="leg"/>
+    <rect x="36" y="40" width="6" height="10" rx="2" class="leg"/>
+    <rect x="18" y="28" width="28" height="20" rx="6" class="body"/>
+    <rect x="20" y="12" width="24" height="20" rx="6" class="body"/>
+    <rect x="16" y="14" width="8" height="12" rx="3" class="ear"/>
+    <rect x="40" y="14" width="8" height="12" rx="3" class="ear"/>
+  </g>
+  <g transform="translate(0, 320)">
+    <ellipse cx="32" cy="56" rx="16" ry="6" class="shadow"/>
+    <rect x="24" y="40" width="6" height="10" rx="2" class="leg"/>
+    <rect x="34" y="46" width="6" height="10" rx="2" class="leg"/>
+    <rect x="20" y="28" width="28" height="18" rx="6" class="body"/>
+    <rect x="36" y="16" width="16" height="16" rx="4" class="body"/>
+    <rect x="36" y="14" width="6" height="14" rx="2" class="ear"/>
+  </g>
+  <g transform="translate(64, 320)">
+    <ellipse cx="32" cy="56" rx="16" ry="6" class="shadow"/>
+    <rect x="24" y="44" width="6" height="10" rx="2" class="leg"/>
+    <rect x="34" y="44" width="6" height="10" rx="2" class="leg"/>
+    <rect x="20" y="28" width="28" height="18" rx="6" class="body"/>
+    <rect x="36" y="16" width="16" height="16" rx="4" class="body"/>
+    <rect x="36" y="14" width="6" height="14" rx="2" class="ear"/>
+  </g>
+  <g transform="translate(128, 320)">
+    <ellipse cx="32" cy="56" rx="16" ry="6" class="shadow"/>
+    <rect x="24" y="46" width="6" height="10" rx="2" class="leg"/>
+    <rect x="34" y="40" width="6" height="10" rx="2" class="leg"/>
+    <rect x="20" y="28" width="28" height="18" rx="6" class="body"/>
+    <rect x="36" y="16" width="16" height="16" rx="4" class="body"/>
+    <rect x="36" y="14" width="6" height="14" rx="2" class="ear"/>
+  </g>
+  <g transform="translate(0, 384)">
+    <ellipse cx="32" cy="56" rx="16" ry="6" class="shadow"/>
+    <rect x="24" y="40" width="6" height="10" rx="2" class="leg"/>
+    <rect x="34" y="46" width="6" height="10" rx="2" class="leg"/>
+    <rect x="20" y="28" width="28" height="18" rx="6" class="body"/>
+    <rect x="36" y="16" width="16" height="16" rx="4" class="body"/>
+    <rect x="36" y="14" width="6" height="14" rx="2" class="ear"/>
+    <circle cx="42" cy="22" r="2" class="eye"/>
+  </g>
+  <g transform="translate(64, 384)">
+    <ellipse cx="32" cy="56" rx="16" ry="6" class="shadow"/>
+    <rect x="24" y="44" width="6" height="10" rx="2" class="leg"/>
+    <rect x="34" y="44" width="6" height="10" rx="2" class="leg"/>
+    <rect x="20" y="28" width="28" height="18" rx="6" class="body"/>
+    <rect x="36" y="16" width="16" height="16" rx="4" class="body"/>
+    <rect x="36" y="14" width="6" height="14" rx="2" class="ear"/>
+    <circle cx="42" cy="22" r="2" class="eye"/>
+  </g>
+  <g transform="translate(128, 384)">
+    <ellipse cx="32" cy="56" rx="16" ry="6" class="shadow"/>
+    <rect x="24" y="46" width="6" height="10" rx="2" class="leg"/>
+    <rect x="34" y="40" width="6" height="10" rx="2" class="leg"/>
+    <rect x="20" y="28" width="28" height="18" rx="6" class="body"/>
+    <rect x="36" y="16" width="16" height="16" rx="4" class="body"/>
+    <rect x="36" y="14" width="6" height="14" rx="2" class="ear"/>
+    <circle cx="42" cy="22" r="2" class="eye"/>
+  </g>
+  <g transform="translate(0, 448)">
+    <ellipse cx="32" cy="56" rx="16" ry="6" class="shadow"/>
+    <rect x="24" y="40" width="6" height="10" rx="2" class="leg"/>
+    <rect x="34" y="46" width="6" height="10" rx="2" class="leg"/>
+    <rect x="20" y="28" width="28" height="18" rx="6" class="body"/>
+    <rect x="36" y="16" width="16" height="16" rx="4" class="body"/>
+    <rect x="36" y="14" width="6" height="14" rx="2" class="ear"/>
+    <circle cx="42" cy="22" r="2" class="eye"/>
+  </g>
+  <g transform="translate(64, 448)">
+    <ellipse cx="32" cy="56" rx="16" ry="6" class="shadow"/>
+    <rect x="24" y="44" width="6" height="10" rx="2" class="leg"/>
+    <rect x="34" y="44" width="6" height="10" rx="2" class="leg"/>
+    <rect x="20" y="28" width="28" height="18" rx="6" class="body"/>
+    <rect x="36" y="16" width="16" height="16" rx="4" class="body"/>
+    <rect x="36" y="14" width="6" height="14" rx="2" class="ear"/>
+    <circle cx="42" cy="22" r="2" class="eye"/>
+  </g>
+  <g transform="translate(128, 448)">
+    <ellipse cx="32" cy="56" rx="16" ry="6" class="shadow"/>
+    <rect x="24" y="46" width="6" height="10" rx="2" class="leg"/>
+    <rect x="34" y="40" width="6" height="10" rx="2" class="leg"/>
+    <rect x="20" y="28" width="28" height="18" rx="6" class="body"/>
+    <rect x="36" y="16" width="16" height="16" rx="4" class="body"/>
+    <rect x="36" y="14" width="6" height="14" rx="2" class="ear"/>
+    <circle cx="42" cy="22" r="2" class="eye"/>
+  </g>
+</svg>

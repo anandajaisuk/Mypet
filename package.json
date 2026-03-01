@@ -9,7 +9,10 @@
     "lint": "eslint"
   },
   "dependencies": {
+    "@fontsource/press-start-2p": "^5.2.7",
     "next": "16.1.6",
+    "phaser": "^3.90.0",
+    "pngjs": "^7.0.0",
     "react": "19.2.3",
     "react-dom": "19.2.3"
   },
